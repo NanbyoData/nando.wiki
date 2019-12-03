@@ -2,7 +2,7 @@
 ## NanbyoDataサイト
 
 * 現在，山本さんのGitHub Pagesでサイトを公開
-** http://nanbyodata.jp
+  * http://nanbyodata.jp
 
 オントロジーを http://nanbyodata.jp/xxx/yyy などの URI を使って作成し，最終的に出来上がったものを nanbyoudata.jp でホスティングする．
 
@@ -39,7 +39,7 @@ cp ./nanbyo.html ./index.html
 ```
 
 * テスト用に GitHub Pages で index.html(nanbyo.html) を表示
-** https://aidrd.github.io/nando/
+  * https://aidrd.github.io/nando/
 * 添付の owl2xhtml.xsl を適当に書き換えるとヘッダなどや見た目を自由に変更可能
 
 

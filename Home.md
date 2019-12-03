@@ -35,8 +35,7 @@ xsltproc --output ./nanbyo.html ./owl2xhtml.xsl ./nanbyo.rdf
 cp ./nanbyo.html ./index.html
 ```
 
+* テスト用に GitHub Pages で index.html(nanbyo.html) を表示
 * 添付の owl2xhtml.xsl を適当に書き換えるとヘッダなどや見た目を自由に変更可能
 
-
-### GitHub Pages で index.html(nanbyo.html) を表示
 

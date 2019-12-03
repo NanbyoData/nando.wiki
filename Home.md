@@ -1,27 +1,23 @@
 
 ## NanbyoDataサイト
 
-オントロジーを http://nanbyodata.jp/xxx/yyy などの URI を使って作成し、
-最終的に出来上がったものを nanbyoudata.jp でホスティングすれば良さそうです。
+オントロジーを http://nanbyodata.jp/xxx/yyy などの URI を使って作成し，最終的に出来上がったものを nanbyoudata.jp でホスティングする．
 
-Content-type negotiation でオントロジーファイルや HTML を返し分ける Nginx の設定は
-下記のようにしていました。
-
-   location /resource {
-       root   /data/biohackathon/www;
-
-       types {
-           application/xslt+xml   xsl;
-           application/xml        xml;
-           application/rdf+xml    rdf;
-           application/rdf+xml    owl;
-           text/turtle            ttl;
-       }
-       default_type text/html;
-       try_files $uri $uri.$rdf_suffix =404;
-   }
-
-
+* Content-type negotiation でオントロジーファイルや HTML を返し分ける Nginx の設定のサンプルは下記の通り．
+```
+location /resource {
+ root   /data/biohackathon/www;
+ types {
+  application/xslt+xml   xsl;
+  application/xml        xml;
+  application/rdf+xml    rdf;
+  application/rdf+xml    owl;
+  text/turtle            ttl;
+ }
+ default_type text/html;
+ try_files $uri $uri.$rdf_suffix =404;
+}
+```
   
   
 ## ttl ファイルからオントロジー説明用の html ファイルを生成

@@ -12,14 +12,16 @@ faldo.ttl を真似して難病のオントロジーを ttl ファイルにし�
 最終的に出来上がったものを nanbyoudata.jp でホスティングすれば良さそうです。
 
 % cat /data/biohackathon/bin/update.sh
+```
 #!/bin/sh
 
- export PATH="/data/biohackathon/local/bin:$PATH"
- cd /data/biohackathon/update
- wget --no-check-certificate https://github.com/OBF/FALDO/raw/master/faldo.ttl 2> /dev/null
- rapper -i turtle -o rdfxml-abbrev faldo.ttl > faldo.rdf 2> /dev/null
- xsltproc --output faldo.html owl2xhtml.xsl faldo.rdf 2> /dev/null
- mv -f faldo.ttl faldo.rdf faldo.html /data/biohackathon/www/resource
+export PATH="/data/biohackathon/local/bin:$PATH"
+cd /data/biohackathon/update
+wget --no-check-certificate https://github.com/OBF/FALDO/raw/master/faldo.ttl 2> /dev/null
+rapper -i turtle -o rdfxml-abbrev faldo.ttl > faldo.rdf 2> /dev/null
+xsltproc --output faldo.html owl2xhtml.xsl faldo.rdf 2> /dev/null
+mv -f faldo.ttl faldo.rdf faldo.html /data/biohackathon/www/resource
+```
 
 添付の owl2xhtml.xsl を適当に書き換えるとヘッダなどや見た目を自由に変更できます。
 

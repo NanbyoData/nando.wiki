@@ -1,6 +1,6 @@
 
 ## NanbyoData会議
-
+[2020/01/20@Kernel](https://github.com/aidrd/nando/wiki/NanbyoData会議_20200120)
 
 
 ## NanbyoDataサイト

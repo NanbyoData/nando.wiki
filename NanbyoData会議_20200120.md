@@ -9,10 +9,10 @@
 * NANDO βバージョン構築
 
 ### できてる事
-* JSON->TTL
- * 難病
+- JSON->TTL
+    - 難病
 
 ### やる事
-* JSON->TTL
- * 小慢
+- JSON->TTL
+    - 小慢
 
